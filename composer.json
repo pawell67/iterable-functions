@@ -1,6 +1,6 @@
 {
     "name": "pawell67/iterable-functions",
-    "description": "Userland polyfill for proposed iterator_* functions: lazy counterparts of array_* functions for any iterable (iterator_map, iterator_filter, iterator_slice, ...)",
+    "description": "Userland polyfill for the proposed iterable\\ functions: lazy and terminal functions for any iterable (iterable\\map, iterable\\filter, iterable\\take, ...)",
     "type": "library",
     "license": "MIT",
     "keywords": ["iterable", "iterator", "generator", "lazy", "polyfill", "rfc"],
